@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Introduction about me">
     <title>About - Maksym Holtsev</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("theme") ??
+          (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      } catch {}
+    </script>
     <link rel="stylesheet" href="css/style.css">
     <script type="module" src="js/main.js"></script>
   </head>
@@ -19,7 +26,20 @@
     <main>
       <section class="about-text">
         <h1>About</h1>
-        <p>I was born in Ukraine and came to the U.S. and Alaska 4 years ago. I finished high school and will soon finish my degree here in Alaska. I enjoy gaming, sports, coding, and piano.</p> 
+        <p>I'm Maksym, a senior computer science major at the University of Alaska Anchorage. I was born in Ukraine, moved to Alaska as a teenager, finished high school here, and will soon finish my degree here too.</p>
+        <p>I like building things people can actually use and play. Most of my projects fall into two areas: web development and games. My favorite is when they meet, like Card Codex, a web database I built for the cards in my team's game.</p>
+
+        <h2>Skills</h2>
+        <ul>
+          <li><strong>Languages:</strong> Python, JavaScript, C++, GDScript, HTML, CSS</li>
+          <li><strong>Frameworks &amp; tools:</strong> Django, React, Vite, Godot, Git &amp; GitHub</li>
+        </ul>
+
+        <h2>Outside of coding</h2>
+        <p>When I'm not programming, I'm usually gaming, playing sports, or practicing piano.</p>
+
+        <h2>Find me online</h2>
+        <p>See my work on <a href="https://github.com/Maximgg21">GitHub</a>, or reach out through my <a href="contact.html">contact page</a>.</p>
       </section>
     </main>
     <footer>This page was made by Maksym Holtsev for CSCE A490 class at UAA</footer>

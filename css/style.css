@@ -11,6 +11,7 @@
   --font-size: 1rem;
   --space: 1rem;
   --content-width: 60ch;
+  color-scheme: light;
 }
 
 :root[data-theme="dark"] {
@@ -20,6 +21,7 @@
   --nav-text: #e6e6e6;
   --link: #8ab4ff;
   --link-active: #444444;
+  color-scheme: dark;
 }
 
 * {
@@ -36,6 +38,7 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  min-height: 100dvh;
 }
 
 main {
@@ -44,11 +47,10 @@ main {
   align-items: center;
   flex: 1;
   padding: var(--space);
-  gap: 5rem;
+  gap: clamp(2rem, 8vw, 5rem);
 }
 
 h1 {
-  justify-content: center;
   text-align: center;
 }
 
@@ -58,7 +60,7 @@ a {
 }
 
 header {
-  display:flex;
+  display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
@@ -124,7 +126,6 @@ footer {
   width: 100%;
   max-width: 70rem;
   text-align: center;
-  
 }
 
 .project-list {
@@ -136,7 +137,7 @@ footer {
   text-align: center;
 }
 
-.project-list li {
+.project-list > li {
   border: 1px solid var(--text);
   padding: var(--space);
   border-radius: 0.5rem;
@@ -148,9 +149,61 @@ table {
 }
 
 th, td {
-    border: 1px solid var(--text);
-    padding: 0.25rem 0.5rem;
-  }
+  border: 1px solid var(--text);
+  padding: 0.25rem 0.5rem;
+}
+
+.introduction > div {
+  text-align: center;
+}
+
+.intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: var(--space);
+}
+
+.button {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--text);
+  border-radius: 0.5rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+  border-color: var(--link-hover);
+  background: var(--link-hover);
+  color: #1a1a1a;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.375rem;
+  list-style: none;
+  padding: 0;
+  margin-block: 0.75rem;
+}
+
+.tags li {
+  font-size: 0.85rem;
+  padding: 0.125rem 0.5rem;
+  border: 1px solid var(--text);
+  border-radius: 999px;
+}
 
 .introduction {
   display: flex;
@@ -162,10 +215,8 @@ th, td {
 
 .intro-img {
   width: clamp(120px, 30%, 220px);
-}
-
-.tba-later {
-  margin: auto;
+  height: auto;
+  border-radius: 50%;
 }
 
 .about-text {
@@ -177,9 +228,24 @@ th, td {
   max-width: var(--content-width);
 }
 
+.about-text h2 {
+  margin-top: calc(var(--space) * 1.5);
+}
+
+.about-text p,
+.about-text ul {
+  width: 100%;
+  margin-top: calc(var(--space) / 2);
+}
+
 .contact-table {
   width: 100%;
   max-width: var(--content-width);
+}
+
+.contact-table > p {
+  text-align: center;
+  margin-block: calc(var(--space) / 2) var(--space);
 }
 
 .table-scroll {

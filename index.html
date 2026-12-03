@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio of Maksym Holtsev, a senior computer science student at UAA.">
     <title>Portfolio - Maksym Holtsev</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("theme") ??
+          (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      } catch {}
+    </script>
     <link rel="stylesheet" href="css/style.css">
     <script type="module" src="js/main.js"></script>
   </head>
@@ -19,28 +26,55 @@
     <main>
       <section class="introduction">
         <div>
-          <h1>Hello everybody!</h1>
-          <p>My name is Maksym Holtsev and I'm senior computer science major at UAA.</p>
+          <h1>Hi, I'm Maksym Holtsev</h1>
+          <p>Senior computer science student at UAA, building web apps and games.</p>
+          <div class="intro-actions">
+            <a class="button" href="contact.html">Contact me</a>
+          </div>
         </div>
         <img
           class="intro-img"
-          src="assets/hand-with-hi-sign-cartoon-vector-icon-illustration-people-object-icon-isolated-flat-vector_138676-13699.avif"
-          alt="Cartoon hand waving hello.">
+          width="440"
+          height="440"
+          src="assets/headshot.webp"
+          alt="Headshot of Maksym Holtsev.">
       </section>
       <section class="projects">
         <h2>Projects</h2>
         <ul class="project-list">
           <li>
-            <h3>a490-django-project</h3>
-            <p>Card Codex - a web card database for the Evil Dungeon Game.</p>
-            <p>Python, HTML, CSS, JavaScript</p>
-            <a href="https://github.com/Maximgg21/a490-django-project">View on GitHub</a>
+            <h3>Card Codex</h3>
+            <p>A web database for browsing and managing the cards in Evil Dungeon Game.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Django</li>
+              <li>Python</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <a href="https://github.com/Maximgg21/a490-django-project">View Card Codex on GitHub</a>
           </li>
           <li>
-            <h3>A401-Project</h3>
-            <p>Turn-based roguelike deckbuilder on a tile grid.</p>
-            <p>Godot 4.7, GDScript</p>
-            <a href="https://github.com/Maximgg21/A401-Project">View on GitHub</a>
+            <h3>Evil Dungeon Game</h3>
+            <p>Turn-based roguelike deckbuilder on a tile grid. Team project where I was the lead developer and project manager.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Godot 4.7</li>
+              <li>GDScript</li>
+            </ul>
+            <a href="https://github.com/Maximgg21/A401-Project">View Evil Dungeon Game on GitHub</a>
+          </li>
+          <li>
+            <h3>Pomodoro App</h3>
+            <p>Focus timer with pomodoro, short break and long break modes, custom fonts and colors, an alarm sound, and settings saved between visits.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>React</li>
+              <li>Tailwind CSS</li>
+              <li>Vite</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://pomodoro-app-holtsev.netlify.app/">Try Pomodoro App live</a>
+              <a href="https://github.com/Maximgg21/Pomodoro-App">View Pomodoro App on GitHub</a>
+            </p>
           </li>
         </ul>
       </section>

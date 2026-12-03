@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="A list of ways to contact me">
     <title>Contact - Maksym Holtsev</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("theme") ??
+          (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      } catch {}
+    </script>
     <link rel="stylesheet" href="css/style.css">
     <script type="module" src="js/main.js"></script>
   </head>
@@ -19,23 +26,32 @@
     <main>
       <section class="contact-table">
         <h1>Contact</h1>
+        <p>The best way to reach me is by email. You can also see my work on GitHub or connect with me on LinkedIn.</p>
         <div class="table-scroll" role="region" aria-labelledby="contact-caption" tabindex="0">
           <table>
             <caption id="contact-caption">Ways to contact me</caption>
             <thead>
               <tr>
                 <th>Method</th>
-                <th>Data</th>
+                <th>Details</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>Email</td>
-                <td><a href="mailto:mholtsev@alaska.edu">mholtsev@alaska.edu</a></td>
+                <td><a href="mailto:goltsev995@gmail.com">goltsev995@gmail.com</a></td>
               </tr>
               <tr>
-                <td>Phone</td>
-                <td><a href="tel:+19075136976">(907) 513-6976</a></td>
+                <td>GitHub</td>
+                <td><a href="https://github.com/Maximgg21">github.com/Maximgg21</a></td>
+              </tr>
+              <tr>
+                <td>LinkedIn</td>
+                <td><a href="https://www.linkedin.com/in/maksym-holtsev-4bb44124a/">linkedin.com/in/maksym-holtsev</a></td>
+              </tr>
+              <tr>
+                <td>Location</td>
+                <td>Anchorage, Alaska</td>
               </tr>
             </tbody>
           </table>

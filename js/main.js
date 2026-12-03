@@ -16,12 +16,12 @@ function applyTheme(theme) {
 themeBtn.addEventListener("click", () => {
   const next = root.dataset.theme === "light" ? "dark" : "light";
   applyTheme(next);
-  localStorage.setItem("theme", next);
-})
+  try {
+    localStorage.setItem("theme", next);
+  } catch {}
+});
 
-const savedTheme = localStorage.getItem("theme");
-const prefersLight = matchMedia("(prefers-color-scheme: light)").matches;
-applyTheme(savedTheme ?? (prefersLight ? "light" : "dark"));
+applyTheme(root.dataset.theme);
 
 function pageName(path) {
   return path.split("/").pop().replace(".html", "") || "index";
